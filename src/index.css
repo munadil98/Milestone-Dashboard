@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Hanken+Grotesk:wght@400;600;700&family=Open+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #83917F; /* Soft Sage Green */
+  --color-primary-light: #9BB096;
+  --color-primary-container: #E7EBDD; /* Leafy Soft Sage Green Container */
+  --color-on-primary-container: #2D3A29;
+  
+  --color-secondary: #B3A394; /* Earthy Wood/Bark Sand color */
+  --color-secondary-container: #F9F4EE; /* Soft Warm Cream Ceramic Container */
+  --color-on-secondary-container: #4E443C;
+  
+  --color-tertiary: #EAD8C0; /* Warm Peach Sand Clay */
+  --color-tertiary-fixed: #E1EAD8; /* Meadow Fertilizer Green */
+  --color-on-tertiary-fixed-variant: #3A4E33;
+  
+  --color-background: #FDFBF7; /* Earthy Warm Oasis Cream Base */
+  --color-on-background: #292524; /* Stone 800 Charcoal */
+  
+  --color-surface-card: #FFFFFF;
+  --color-surface-container-low: #FBF9F4; /* Light Soft Cream */
+  --color-surface-container: #F2EDE4; /* Warm clay gray */
+  --color-surface-container-high: #EAE3D9; /* Darker sand cream */
+  --color-surface-container-highest: #DDD0BC;
+  --color-surface-bright: #FDFBF7;
+  
+  --color-on-surface: #292524; /* Stone 800 */
+  --color-on-surface-variant: #57534E; /* Stone 600 */
+  --color-inverse-surface: #1C1917; /* Stone 900 */
+  --color-inverse-on-surface: #F5F5F4; /* Stone 100 */
+  
+  --color-border-subtle: #E6E1D8; /* Light warm boundary */
+  --color-outline: #878580;
+  --color-outline-variant: #D6D1C7;
+  --color-sidebar-bg: #F2EDE4; /* Oasis Warm cream clay */
+  --color-sidebar-text: #57534E; /* Stone 600 */
+  
+  --color-status-success: #608064; /* Herb Sage Green */
+  --color-status-critical: #9E5B53; /* Clay Terracotta Red */
+  --color-status-warning: #C29053; /* Ochre Amber Sand */
+  --color-status-info: #5B8896; /* Soft Lake Water Blue */
+
+  --font-sans: "Hanken Grotesk", "Open Sans", system-ui, sans-serif;
+  --font-headline: "Playfair Display", "Lora", Georgia, serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Custom CSS Helpers */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #bfc7d4;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #707883;
+}
+
+/* Base resets */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-headline);
+}

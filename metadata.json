@@ -1,0 +1,6 @@
+{
+  "name": "Milestone Dashboard",
+  "description": "A high-fidelity premium administrative dashboard featuring real-time system monitoring, visual analytics, interactive telemetry maps, and an interface library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
